@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🔥 Toni_4819 — Portfolio</title>
+  <style>
+    :root{
+      --bg:#0e0c07;--card:#1a1410;--muted:#f3c6a1;--text:#fff8f2;--accent:#ff922b;--accent2:#6ee7b7;--border:#ff7b00;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Noto Sans',sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--accent2);text-decoration:none;transition:.3s}
+    a:hover{color:var(--accent)}
+    header{position:sticky;top:0;background:linear-gradient(180deg,rgba(14,12,7,.9),rgba(14,12,7,.6));backdrop-filter:saturate(140%) blur(10px);border-bottom:2px solid var(--border);z-index:50;animation:slideDown 1s ease}
+    nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:0.75rem 1rem}
+    .brand{font-weight:800;letter-spacing:.4px;color:var(--accent);animation:pulse 2s infinite}
+    .spacer{flex:1}
+    .btn{padding:.55rem .9rem;border:1px solid var(--border);border-radius:14px;background:#261c11;cursor:pointer;color:var(--text);transition:.3s}
+    .btn:hover{border-color:var(--accent);background:var(--accent);color:#000}
+    main{max-width:1100px;margin:0 auto;padding:2rem 1rem;display:grid;gap:1.5rem}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:1rem;align-items:center;animation:fadeIn 1.3s ease}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:1.1rem;transition:.3s;}
+    .card:hover{transform:translateY(-4px);box-shadow:0 0 20px rgba(255,123,0,.4)}
+    .title{font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1.1;margin:.2rem 0 0.6rem 0;color:var(--accent)}
+    .subtitle{color:var(--muted);margin:.2rem 0 1rem 0}
+    .pill{display:inline-flex;gap:.45rem;align-items:center;border:1px solid var(--border);background:#261c11;padding:.35rem .7rem;border-radius:999px;font-size:.9rem;margin:.25rem .25rem .25rem 0;transition:.3s}
+    .pill:hover{background:var(--accent);color:#000}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+    .col-4{grid-column:span 4}
+    .col-6{grid-column:span 6}
+    .col-8{grid-column:span 8}
+    .col-12{grid-column:span 12}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.col-4,.col-6,.col-8{grid-column:span 12}}
+    h2{font-size:1.15rem;margin:.2rem 0 0.8rem 0;color:var(--accent2)}
+    ul{margin:.3rem 0 .6rem 1rem}
+    li{margin:.25rem 0}
+    .kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;background:#261c11;border:1px solid var(--border);padding:.15rem .4rem;border-radius:6px}
+    footer{max-width:1100px;margin:1rem auto 2rem auto;color:var(--muted);padding:0 1rem;text-align:center;animation:fadeIn 2s ease}
+    .timeline{border-left:2px dashed var(--accent);padding-left:1rem;margin-left:.4rem}
+    .timeline .t{margin:.6rem 0}
+    .badge{font-size:.75rem;opacity:.85;margin-left:.4rem;color:var(--muted)}
+    @keyframes pulse{0%{opacity:1}50%{opacity:.6}100%{opacity:1}}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slideDown{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">🔥 Toni_4818<span class="badge"> aka Toni_4819 ✨</span></div>
+      <div class="spacer"></div>
+      <a href="#profil" class="btn">👤 Profil</a>
+      <a href="#projets" class="btn">💡 Projets</a>
+      <a href="#serveur" class="btn">🖥️ Serveur</a>
+      <a href="#contact" class="btn">📩 Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero card" id="profil">
+      <div>
+        <h1 class="title">🎮 Étudiant passionné par Minecraft</h1>
+        <p class="subtitle">⚙️ Plugins, configuration et un peu de dev — focus sur Paper/Spigot, Forge 1.20.1, et des outils comme MCreator, Electron + MCLC/MSMC.</p>
+        <div>
+          <span class="pill">⌨️ Claviers : AZERTY & QWERTY</span>
+          <span class="pill">💻 PC portable</span>
+          <span class="pill">⚔️ Niveau ~5000 dans Sword Master</span>
+          <span class="pill">🌍 Serveur survie : SkyOne</span>
+        </div>
+      </div>
+      <div class="card">
+        <h2>✨ Compétences & Intérêts</h2>
+        <ul>
+          <li>🛠️ Administration de serveurs Minecraft (Paper 1.21.4 preview, Multiverse Core, Essentials, AdvancedChat, BedWars1058, RivalPickaxes…)</li>
+          <li>🎯 Création de plugins/mini‑jeux : Quake (laser, power‑ups, clic gauche « push », arènes)</li>
+          <li>📦 MCreator : items/blocks consommables, GUI qui donne des objets aléatoires</li>
+          <li>🌐 Frontend léger pour launchers (Electron) et sites HTML/CSS.</li>
+        </ul>
+        <h2>⚡ Préférences</h2>
+        <ul>
+          <li>📌 Réponses concises, directes (« A / Q » quand possible)</li>
+          <li>🔒 <span class="kbd">enforce-secure-profile=true</span> (garder activé, trouver d’autres solutions au « chat missing public key »)</li>
+          <li>🏷️ SkyOne : rôles (modo &lt; admin &lt; VIP &lt; membre)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid" id="projets">
+      <div class="card col-8">
+        <h2>💡 Projets marquants</h2>
+        <div class="timeline">
+          <div class="t"><strong>🚀 Launcher moddé (2025‑03‑09)</strong> — Electron + MCLC/MSMC (online only). Télécharge les mods Forge 1.20.1 (47.4.0) depuis Dropbox en direct, vérifie les mods avant lancement.</div>
+          <div class="t"><strong>🔫 Plugin Quake (2025‑05‑10)</strong> — package <span class="kbd">org.toni_4819.skyonequake</span>, refonte from scratch, classe principale <span class="kbd">Main.java</span>.</div>
+          <div class="t"><strong>🛡️ BedWars</strong> — Traductions complètes FR (<span class="kbd">messages_fr.yml</span>), formats sidebar/tab list personnalisés, compat 1.21.4 visée pour BedWars1058.</div>
+          <div class="t"><strong>💬 AdvancedChat (2025‑04‑06)</strong> — Demande d’une traduction FR « tout‑en‑un ».</div>
+          <div class="t"><strong>🎨 Items/Textures</strong> — Exploration ItemsAdder vs modèles .json d’Origin Realms (non compatibles IA).</div>
+          <div class="t"><strong>🎲 MCreator</strong> — Bouton GUI ⇒ objet aléatoire ; blocs consommables en main ; intégration d’items custom.</div>
+        </div>
+      </div>
+      <div class="card col-4">
+        <h2>🛠️ Outils & stacks</h2>
+        <ul>
+          <li>📡 Serveurs : Paper (1.21.4 preview), Multiverse Core</li>
+          <li>🔑 Auth : MSMC (online‑only)</li>
+          <li>📦 Mods : Forge 1.20.1 (47.4.0)</li>
+          <li>🧩 Plugins : Essentials, DiscordSRV, AdvancedChat, BedWars1058, RivalPickaxes</li>
+          <li>💻 Dev : Java, Skript, Electron, HTML/CSS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid" id="serveur">
+      <div class="card col-6">
+        <h2>🖥️ Serveur Minecraft (SkyOne)</h2>
+        <ul>
+          <li>🌍 Type : Survie (2–10 joueurs en ligne)</li>
+          <li>⚙️ Mods/Plugins notables : Multiverse Core, AdvancedChat, BedWars1058, RivalPickaxes</li>
+          <li>🔒 Chat : préférences de sécurité strictes (profils sécurisés)</li>
+        </ul>
+      </div>
+      <div class="card col-6">
+        <h2>🌐 Traductions & Config</h2>
+        <ul>
+          <li>📖 Traductions FR : AdvancedChat, BedWars (messages & sidebars)</li>
+          <li>📂 Catégories & items custom : <span class="kbd">category.yml</span></li>
+          <li>📜 Scripts Skript et intégrations diverses</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="objectifs">
+      <h2>🎯 Objectifs à court terme</h2>
+      <ul>
+        <li>🛡️ Rendre BedWars1058 pleinement compatible 1.21.4</li>
+        <li>🔫 Finaliser le plugin Quake (laser + push + power‑ups)</li>
+        <li>🚀 Améliorer le launcher (MAJ auto et checks plus poussés)</li>
+      </ul>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>📩 Contact</h2>
+      <p>Tu peux adapter cette section : liens GitHub (hébergement des mods), Discord, ou e‑mail.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>🔥 Dernière mise à jour : 21 août 2025 — Ce site compile uniquement des infos partagées dans nos échanges.</p>
+  </footer>
+</body>
+</html>
